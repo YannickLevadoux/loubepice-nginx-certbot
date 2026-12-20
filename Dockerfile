@@ -2,7 +2,7 @@
 
 ARG SOURCE_DATE_EPOCH=1766416952
 
-FROM jonasal/nginx-certbot:6.2.0-nginx1.31.6@sha256:ccd7b8b4fbb538a493012b52edfddeb51cbfec974ef7f8cd341894c5dae02925 AS module-builder
+FROM jonasal/nginx-certbot:6.2.0-nginx1.31.11@sha256:14ff049cdbf1de9f6a75b825452752c5960d2ed458e148b4ec050a13e98dcd2b AS module-builder
 
 ARG SOURCE_DATE_EPOCH
 
@@ -12,13 +12,13 @@ RUN set -eux; \
     rm -f /etc/apt/sources.list.d/debian.sources; \
     printf '%s\n' \
       'Types: deb' \
-      'URIs: https://snapshot.debian.org/archive/debian/20261003T000000Z' \
+      'URIs: https://snapshot.debian.org/archive/debian/20261213T000000Z' \
       'Suites: trixie trixie-updates' \
       'Components: main' \
       'Signed-By: /usr/share/keyrings/debian-archive-keyring.pgp' \
       '' \
       'Types: deb' \
-      'URIs: https://snapshot.debian.org/archive/debian-security/20261003T000000Z' \
+      'URIs: https://snapshot.debian.org/archive/debian-security/20261213T000000Z' \
       'Suites: trixie-security' \
       'Components: main' \
       'Signed-By: /usr/share/keyrings/debian-archive-keyring.pgp' \
@@ -33,8 +33,8 @@ RUN set -eux; \
       libpcre2-dev \
       zlib1g-dev
 
-ARG NGINX_VERSION=1.31.6
-ARG NGINX_SHA256=974ed5298a5e398e008704ed5db284e655fc270c596493dbccada452448fc9f1
+ARG NGINX_VERSION=1.31.11
+ARG NGINX_SHA256=70a9423c0adb82c6092ce2aed7b724c0fb5a50ca15749b1be36f5d76eb19915e
 ARG HEADERS_MORE_VERSION=0.40
 ARG HEADERS_MORE_SHA256=c14cb5e6c998590c209efbf77bd7637ce2cab02332e4192756a8af5b26ba4284
 
@@ -58,7 +58,7 @@ RUN set -eux; \
     touch --date="@${SOURCE_DATE_EPOCH}" objs/ngx_http_headers_more_filter_module.so; \
     test -s objs/ngx_http_headers_more_filter_module.so
 
-FROM jonasal/nginx-certbot:6.2.0-nginx1.31.6@sha256:ccd7b8b4fbb538a493012b52edfddeb51cbfec974ef7f8cd341894c5dae02925
+FROM jonasal/nginx-certbot:6.2.0-nginx1.31.11@sha256:14ff049cdbf1de9f6a75b825452752c5960d2ed458e148b4ec050a13e98dcd2b
 
 ARG SOURCE_DATE_EPOCH
 ARG SOURCE_URL=https://github.com/YannickLevadoux/loubepice-nginx-certbot
@@ -70,8 +70,8 @@ LABEL org.opencontainers.image.title="Loub'Epice Nginx Certbot" \
       org.opencontainers.image.version="${IMAGE_VERSION}" \
       org.opencontainers.image.source="${SOURCE_URL}" \
       org.opencontainers.image.revision="${SOURCE_REVISION}" \
-      org.opencontainers.image.base.name="docker.io/jonasal/nginx-certbot:6.2.0-nginx1.31.6" \
-      org.opencontainers.image.base.digest="sha256:ccd7b8b4fbb538a493012b52edfddeb51cbfec974ef7f8cd341894c5dae02925"
+      org.opencontainers.image.base.name="docker.io/jonasal/nginx-certbot:6.2.0-nginx1.31.11" \
+      org.opencontainers.image.base.digest="sha256:14ff049cdbf1de9f6a75b825452752c5960d2ed458e148b4ec050a13e98dcd2b"
 
 COPY requirements-runtime.txt /tmp/requirements-runtime.txt
 
@@ -79,13 +79,13 @@ RUN set -eux; \
     rm -f /etc/apt/sources.list.d/debian.sources; \
     printf '%s\n' \
       'Types: deb' \
-      'URIs: https://snapshot.debian.org/archive/debian/20261003T000000Z' \
+      'URIs: https://snapshot.debian.org/archive/debian/20261213T000000Z' \
       'Suites: trixie trixie-updates' \
       'Components: main' \
       'Signed-By: /usr/share/keyrings/debian-archive-keyring.pgp' \
       '' \
       'Types: deb' \
-      'URIs: https://snapshot.debian.org/archive/debian-security/20261003T000000Z' \
+      'URIs: https://snapshot.debian.org/archive/debian-security/20261213T000000Z' \
       'Suites: trixie-security' \
       'Components: main' \
       'Signed-By: /usr/share/keyrings/debian-archive-keyring.pgp' \
@@ -103,7 +103,7 @@ RUN set -eux; \
     rm /tmp/requirements-runtime.txt
 
 COPY --from=module-builder \
-  /usr/src/nginx-1.31.6/objs/ngx_http_headers_more_filter_module.so \
+  /usr/src/nginx-1.31.11/objs/ngx_http_headers_more_filter_module.so \
   /usr/lib/nginx/modules/ngx_http_headers_more_filter_module.so
 
 RUN set -eux; \
