@@ -86,10 +86,10 @@ Le build local `linux/amd64` et `tests/test-image.sh` ont réussi le
 
 ## Digest publié
 
-`1.2.0`  
+`1.2.2`  
 
 ```
-yannick7fr/nginx-certbot-custom@sha256:93de185acd7fdf6d1591a868579cfdb64a5393b2276d2f8938c40b52b53c8fa3
+yannick7fr/nginx-certbot-custom@sha256:722017c0597376f82901b4b0ebc8231a1f84f2409a4ccef845e76a49759ec0a3
 ```
 
 ## Évolution du Dockerfile
