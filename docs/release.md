@@ -45,8 +45,8 @@ C'est la version la plus récente vérifiée le 20 décembre 2026. Le build loca
 `linux/amd64` et le script `tests/test-image.sh` ont réussi. Cette mise à jour
 locale vise `1.2.2` et n’est pas publiée ; la version `1.2.0` reste inchangée.
 
-## Digest 1.2.0
+## Digest 1.2.2
 
 État : publié.
 
-Digest : yannick7fr/nginx-certbot-custom@sha256:93de185acd7fdf6d1591a868579cfdb64a5393b2276d2f8938c40b52b53c8fa3
+Digest : yannick7fr/nginx-certbot-custom@sha256:722017c0597376f82901b4b0ebc8231a1f84f2409a4ccef845e76a49759ec0a3
