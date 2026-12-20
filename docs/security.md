@@ -21,7 +21,7 @@ silencieuse de `1.2.0`. Gitleaks reste bloquant.
 
 ## Vulnérabilités connues
 
-### Candidate 1.2.1 — Nginx 1.31.11
+### Candidate 1.2.2 — Nginx 1.31.11
 
 La candidate vise la base `jonasal/nginx-certbot:6.2.0-nginx1.31.11`.
 Le build et `tests/test-image.sh` réussissent localement ; le scan Trivy reste

@@ -72,7 +72,7 @@ ne doivent jamais être ajoutées aux sources ou aux arguments de construction.
 
 Procédure détaillée : [docs/release.md](docs/release.md).
 
-## Candidate 1.2.1 — Nginx 1.31.11
+## Candidate 1.2.2 — Nginx 1.31.11
 
 La base et les sources Nginx passent à `1.31.11`, la version la plus récente
 de `jonasal/nginx-certbot` vérifiée le 20 décembre 2026. Le module

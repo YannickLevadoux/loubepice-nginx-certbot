@@ -37,13 +37,13 @@ alias flottant. Sa concurrence est sérialisée. Si la version existe déjà, le
 job échoue avant l'authentification et il faut créer une nouvelle version : le
 tag Git et le tag Docker existants ne sont jamais déplacés ou écrasés.
 
-## Candidate 1.2.1 — Nginx 1.31.11
+## Candidate 1.2.2 — Nginx 1.31.11
 
 La base `jonasal/nginx-certbot:6.2.0-nginx1.31.11` est figée au manifeste
 `linux/amd64` `sha256:14ff049cdbf1de9f6a75b825452752c5960d2ed458e148b4ec050a13e98dcd2b`.
 C'est la version la plus récente vérifiée le 20 décembre 2026. Le build local
 `linux/amd64` et le script `tests/test-image.sh` ont réussi. Cette mise à jour
-locale vise `1.2.1` et n’est pas publiée ; la version `1.2.0` reste inchangée.
+locale vise `1.2.2` et n’est pas publiée ; la version `1.2.0` reste inchangée.
 
 ## Digest 1.2.0
 
