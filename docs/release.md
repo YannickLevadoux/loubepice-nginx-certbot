@@ -37,14 +37,14 @@ alias flottant. Sa concurrence est sérialisée. Si la version existe déjà, le
 job échoue avant l'authentification et il faut créer une nouvelle version : le
 tag Git et le tag Docker existants ne sont jamais déplacés ou écrasés.
 
-## Candidate Nginx 1.31.6
+## Candidate 1.2.1 — Nginx 1.31.11
 
-La base `jonasal/nginx-certbot:6.2.0-nginx1.31.6` est figée au digest
-`sha256:ccd7b8b4fbb538a493012b52edfddeb51cbfec974ef7f8cd341894c5dae02925`.
-Le build et les tests locaux `linux/amd64` ont réussi le 3 octobre 2026.
-Cette candidate n’est pas publiée : choisir un nouveau tag `vX.Y.Z` après
-validation de la CI, puis suivre la procédure ci-dessus. Le digest historique
-de `1.2.0` reste celui de l’image publiée avec Nginx `1.31.5`.
+La base `jonasal/nginx-certbot:6.2.0-nginx1.31.11` est figée au manifeste
+`linux/amd64` `sha256:14ff049cdbf1de9f6a75b825452752c5960d2ed458e148b4ec050a13e98dcd2b`.
+C'est la version la plus récente vérifiée le 20 décembre 2026. Le build local
+`linux/amd64` a réussi, mais les tests de l'image restent à exécuter. Cette
+mise à jour locale vise `1.2.1` et n’est pas publiée ; la version `1.2.0` reste
+inchangée.
 
 ## Digest 1.2.0
 
