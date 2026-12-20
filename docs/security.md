@@ -24,8 +24,8 @@ silencieuse de `1.2.0`. Gitleaks reste bloquant.
 ### Candidate 1.2.1 — Nginx 1.31.11
 
 La candidate vise la base `jonasal/nginx-certbot:6.2.0-nginx1.31.11`.
-Les scans Trivy et les tests d’image restent à exécuter avant publication.
-Le rapport CI fera foi pour cette version.
+Le build et `tests/test-image.sh` réussissent localement ; le scan Trivy reste
+à exécuter avant publication. Le rapport CI fera foi pour cette version.
 
 ### Version publiée 1.2.0 (Nginx 1.31.5)
 

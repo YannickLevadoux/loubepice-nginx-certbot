@@ -18,9 +18,9 @@ docker run --rm --platform linux/amd64 --entrypoint nginx "$image_ref" -t
 nginx_version=$(docker run --rm --platform linux/amd64 --entrypoint nginx \
   "$image_ref" -v 2>&1)
 certbot_version=$(docker run --rm --platform linux/amd64 --entrypoint certbot \
-  "$image_ref" --version 2>&1)
+  "$image_ref" --version 2>&1 | sed -n 's/^\(certbot [0-9][^[:space:]]*\)$/\1/p')
 test "$nginx_version" = 'nginx version: nginx/1.31.11'
-test "$certbot_version" = 'certbot 5.8.0'
+test "$certbot_version" = 'certbot 5.11.0'
 docker run --rm --platform linux/amd64 --entrypoint python3 \
   "$image_ref" -m pip check
 

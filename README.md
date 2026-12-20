@@ -12,7 +12,7 @@ ou droit de déploiement et ne contacte jamais la production.
 | Image de base `jonasal/nginx-certbot` | `6.2.0-nginx1.31.11` (`linux/amd64`) | manifeste `sha256:14ff049cdbf1de9f6a75b825452752c5960d2ed458e148b4ec050a13e98dcd2b` |
 | Nginx | `1.31.11` | archive SHA-256 `70a9423c0adb82c6092ce2aed7b724c0fb5a50ca15749b1be36f5d76eb19915e` |
 | headers-more | `0.40` | archive SHA-256 `c14cb5e6c998590c209efbf77bd7637ce2cab02332e4192756a8af5b26ba4284` |
-| Certbot | `5.8.0` | fourni par l'image de base figée |
+| Certbot | `5.11.0` | fourni par l'image de base figée |
 | pip / filelock / urllib3 | `26.2.1` / `3.32.5` / `2.7.0` | wheels PyPI figés et vérifiés par SHA-256 |
 | Python | `3.13` | fourni par l'image de base et corrigé depuis le snapshot Debian figé |
 
@@ -81,9 +81,8 @@ dépendances Python figées restent aux versions indiquées ci-dessus. Cette
 mise à jour est une candidate locale : aucun nouveau tag ni digest publié ne
 lui est associé.
 
-Le build local `linux/amd64` a réussi le 20 décembre 2026, y compris
-`nginx -t`. Le script `tests/test-image.sh` et le scan Trivy restent à exécuter
-avant publication.
+Le build local `linux/amd64` et `tests/test-image.sh` ont réussi le
+20 décembre 2026. Le scan Trivy reste à exécuter avant publication.
 
 ## Digest publié
 
